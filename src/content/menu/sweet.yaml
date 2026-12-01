@@ -490,6 +490,28 @@ slides:
         - "Hoy aprovechamos el sol, mañana cuidamos el planeta"
         - "Tu negocio brilla, el planeta respira."
 
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/smoothies.jpg"
+
+      titulo: "PARA EL ANTOJO, NUNCA HACE FRÍO"
+
+      descripcion:
+        - "El color y sabor de esta Navidad"
+        - "Dulce, picosito y bien frío."
+
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/coconut.jpg"
+
+      titulo: "¡EL POSTRE BEBIBLE DE ESTA NAVIDAD!"
+
+      descripcion:
+        - "Coco tostado, caramelo y pura cremosidad"
+        - "El paraíso en un vaso."
+
 
 
 

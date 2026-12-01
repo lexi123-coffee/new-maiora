@@ -393,6 +393,54 @@ slides:
         - "Esta temporada, el antojo se viste de rey"
         - "¡Prepárate para enamorarte bocado a bocado!"
 
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/jengibre.jpg"
+
+      titulo: "EL SABOR DORADO DE ESTA TEMPORADA"
+
+      descripcion:
+        - "Celebra el buen comer con nuestro toque especial"
+        - "Ven por los tuyos o recíbelos hasta tu puerta."
+
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/pico.jpg"
+
+      titulo: "SI, EL FRÍO DESPIERTA EL HAMBRE..."
+
+      descripcion:
+        - "El antídoto perfecto para este clima"
+        - "¿Antojo sin salir de casa? ¡Mándanos mensaje!"
+
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/suchi.jpg"
+
+      titulo: "SUSHI TODO EL DÍA, TODOS LOS DÍAS"
+
+      descripcion:
+        - "Navidad con toque oriental"
+        - "¡Arma tu orden ya!"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
