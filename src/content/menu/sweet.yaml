@@ -151,27 +151,6 @@ slides:
   - template: triptico
     duration: 14
     data:
-      tituloIzquierda: "ALFAJOR DE OREO"
-      precioIzquierda: "."
-      imagenIzquierda: "/images/alfablack.png"
-
-      tituloDerecha: "CREPAS Y HOT CAKES"
-      precioDerecha: "."
-      imagenDerecha: "/images/three.png"
-
-      centro:
-        title: "CADA POSTRE CUENTA UNA HISTORIA"
-        sub_item_title: "De lunes a domingo, siempre contigo."
-        sub_item_price: " "
-        rows:
-          - title: "Reservaciones y pedidos a domicilio"
-            price: " "
-          - title: "Tel: 351-175-40-97 📞"
-            price: " "
-
-  - template: triptico
-    duration: 14
-    data:
       tituloIzquierda: "MEZCALITA DE MARACUYÁ (DIFERENTES SABORES)"
       precioIzquierda: "."
       imagenIzquierda: "/images/maracuya.jpg"
@@ -382,7 +361,7 @@ slides:
   - template: fullscreen
     duration: 14
     data:
-      imagen: "/images/kindersushi.png"
+      imagen: "/images/bueno.jpeg"
 
       titulo: "ALGO REALMENTE DELICIOSO... ¡SUSHI DULCE!"
 
@@ -395,7 +374,7 @@ slides:
     data:
       imagen: "/images/4coco.jpg"
 
-      titulo: "¡TENEMOS NUEVAS BEBIDAS!"
+      titulo: "¡RICAS, MUY RICAS BEBIDAS!"
 
       descripcion:
         - "LATTE COCO MATCHA"
@@ -493,7 +472,7 @@ slides:
   - template: fullscreen
     duration: 14
     data:
-      imagen: "/images/smoothies.jpg"
+      imagen: "/images/do.png"
 
       titulo: "PARA EL ANTOJO, NUNCA HACE FRÍO"
 
@@ -504,15 +483,13 @@ slides:
   - template: fullscreen
     duration: 14
     data:
-      imagen: "/images/coconut.jpg"
+      imagen: "/images/jaja.png"
 
       titulo: "¡EL POSTRE BEBIBLE DE ESTA NAVIDAD!"
 
       descripcion:
         - "Coco tostado, caramelo y pura cremosidad"
         - "El paraíso en un vaso."
-
-
 
 
 

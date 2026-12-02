@@ -300,7 +300,7 @@ slides:
     data:
       imagen: "/images/suizas.jpg"
 
-      titulo: "¡NUEVO PLATILLO DISPONIBLE!"
+      titulo: "¡NO TE LO PUEDES PERDER!"
 
       descripcion:
         - "ENCHILADAS SUIZAS DE JAMÓN O POLLO"
@@ -396,7 +396,7 @@ slides:
   - template: fullscreen
     duration: 14
     data:
-      imagen: "/images/jengibre.jpg"
+      imagen: "/images/doomsday.png"
 
       titulo: "EL SABOR DORADO DE ESTA TEMPORADA"
 
@@ -407,7 +407,7 @@ slides:
   - template: fullscreen
     duration: 14
     data:
-      imagen: "/images/pico.jpg"
+      imagen: "/images/clean.png"
 
       titulo: "SI, EL FRÍO DESPIERTA EL HAMBRE..."
 
