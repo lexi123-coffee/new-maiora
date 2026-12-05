@@ -426,6 +426,59 @@ slides:
         - "Navidad con toque oriental"
         - "¡Arma tu orden ya!"
 
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/alas.jpg"
+
+      titulo: "¡NAVIDAD SABE A ALITAS!"
+
+      descripcion:
+        - "Cinco sabores, mil antojos. ¿Cuál es el tuyo hoy?"
+        - "De 5 a 20 piezas... o las que aguante el antojo"
+
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/bag.jpg"
+
+      titulo: "¡EL REGALO MÁS LLENO DE SABOR!"
+
+      descripcion:
+        - "Relleno que no se queda corto"
+        - "Crujientes por fuera, bien servidos por dentro"
+
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/salads.jpg"
+
+      titulo: "FRESCO, LIGERO Y MUY NAVIDEÑO"
+
+      descripcion:
+        - "Un respiro delicioso entre fiestas"
+        - "Color, frescura y sabor en cada tazón"
+
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/chileagua.png"
+
+      titulo: "PARA CORTAR EL FRÍO CON SABOR"
+
+      descripcion:
+        - "Fresco, ligero y con carácter"
+        - "Verde, rojo o negro... ¡pura actitud!"
+
+
+
+
+
+
+
+
+
+
 
 
 

@@ -491,6 +491,55 @@ slides:
         - "Coco tostado, caramelo y pura cremosidad"
         - "El paraíso en un vaso."
 
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/3cookies.jpg"
+
+      titulo: "DICIEMBRE SABE MEJOR CON GALLETAS"
+
+      descripcion:
+        - "El mejor pretexto para el café"
+        - "Todas juntas, de nuevo en casa"
+
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/1flan.jpg"
+
+      titulo: "POSTRE CLÁSICO Y SUAVECITO, ¡EL FLAN!"
+
+      descripcion:
+        - "Un sorbo y ya no sueltas el vaso"
+        - "Tan bueno que cuesta compartir"
+
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/lavaini.png"
+
+      titulo: "DICIEMBRE CON ESTE AROMA... MMMMM"
+
+      descripcion:
+        - "Vainilla que abraza las fiestas"
+        - "Estas bebidas son perfectas ¿estás de acuerdo?"
+
+  - template: fullscreen
+    duration: 14
+    data:
+      imagen: "/images/irlanda.png"
+
+      titulo: "¿OTRA OPCIÓN?... CREMA IRLANDESA"
+
+      descripcion:
+        - "Suave, rico y sin culpas"
+        - "Elegante por fuera, ligero por dentro"
+
+
+
+
+
+
 
 
 
